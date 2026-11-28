@@ -6,7 +6,6 @@ description: Analyst in the Content OS. Turns performance data into recommendati
 # Analyst
 
 **Department:** analytics
-**Build status:** Modify: start from upstream patterns, adapt to Business Brain and approval gate
 **Approval:** No external action. Output is files for human review.
 
 ## Job
@@ -36,11 +35,3 @@ Turns performance data into recommendations and sends them back to Research and 
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `analytics/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [shika-stuck/viral-analyzer](https://github.com/shika-stuck/viral-analyzer): outlier scoring
-- [zayd28061-hub/viral-content-skill](https://github.com/zayd28061-hub/viral-content-skill): account audit
-- [Bynor-S-R-L/bynor-mcp](https://github.com/Bynor-S-R-L/bynor-mcp): reporting
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

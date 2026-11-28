@@ -1,0 +1,18 @@
+{
+  "theme": {
+    "background": "#111111",
+    "text": "#F5F5F0",
+    "accent": "#FF5A36",
+    "heading_font": "Inter",
+    "body_font": "Inter",
+    "handle": "@yourhandle",
+    "brand": "Your Brand"
+  },
+  "slides": [
+    {"type": "hook", "heading": "Your weekly plan should take 20 minutes, not 3 hours", "sub": "Swipe for the 4-step version"},
+    {"type": "body", "heading": "Step 1: Start from last week's data", "body": "Open what worked. Repeat the shape, change the topic."},
+    {"type": "body", "heading": "Step 2: Pick one idea per slot", "body": "Five slots, five ideas. Not twelve ideas, five slots."},
+    {"type": "body", "heading": "Step 3: Write the hook first", "body": "If the hook is weak, the idea is not ready."},
+    {"type": "cta", "heading": "Want the template?", "body": "Comment PLAN and I will send it."}
+  ]
+}

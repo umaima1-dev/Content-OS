@@ -6,7 +6,6 @@ description: Content Strategist in the Content OS. Turns research, brand and per
 # Content Strategist
 
 **Department:** planning
-**Build status:** Modify: start from upstream patterns, adapt to Business Brain and approval gate
 **Approval:** No external action. Output is files for human review.
 
 ## Job
@@ -39,12 +38,3 @@ Turns research, brand and performance data into a weekly content plan.
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `planning/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [social-media-skills/skills](https://github.com/social-media-skills/skills): pillars, calendars
-- [Ootto-AI/claude-content-skills](https://github.com/Ootto-AI/claude-content-skills): two-week calendar
-- [zayd28061-hub/viral-content-skill](https://github.com/zayd28061-hub/viral-content-skill): 30-day strategy
-- [kkoppenhaver/cc-skills](https://github.com/kkoppenhaver/cc-skills): topic clusters, editorial calendar
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

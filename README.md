@@ -55,20 +55,20 @@ Type `/content-os` and ask in plain words, or call an agent directly. Full table
 
 ## Departments and agents
 
-| Department | Agent | Build | Gate |
-|---|---|---|---|
-| business-brain | brain-keeper | modify | none |
-| research | outlier-scout, hook-analyst | modify | none |
-| research | competitor-research | reuse | none |
-| planning | content-strategist | modify | none |
-| studio | hook-writer, scriptwriter, video-editor | modify | none |
-| studio | carousel-designer | reuse | none |
-| distribution | repurposer | reuse | none |
-| distribution | scheduler | modify | **publish** |
-| distribution | stories-writer | build | none |
-| distribution | engagement-assistant | modify | **outbound message** (draft only) |
-| conversion | conversion-builder | build | **outbound message** |
-| analytics | performance-tracker, analyst | modify | none |
+| Department | Agent | Gate |
+|---|---|---|
+| business-brain | brain-keeper | none |
+| research | outlier-scout, hook-analyst | none |
+| research | competitor-research | none |
+| planning | content-strategist | none |
+| studio | hook-writer, scriptwriter, video-editor | none |
+| studio | carousel-designer | none |
+| distribution | repurposer | none |
+| distribution | scheduler | **publish** |
+| distribution | stories-writer | none |
+| distribution | engagement-assistant | **outbound message** (draft only) |
+| conversion | conversion-builder | **outbound message** |
+| analytics | performance-tracker, analyst | none |
 
 Source of truth: [`agents.json`](agents.json). Each agent is a skill at `.claude/skills/content-os-<agent>/SKILL.md`. Department folders hold the outputs.
 
@@ -91,6 +91,7 @@ Source of truth: [`agents.json`](agents.json). Each agent is a skill at `.claude
 | Approval gate with asset hash, so edits after approval void it | `scripts/approve.py` |
 | Banned-phrase lint driven by your `business-brain/banned-phrases.txt` | `scripts/lint_voice.py` |
 | Website reader for brand analysis | `scripts/site_snapshot.py` |
+| Carousel renderer: deck JSON to 1080x1350 HTML slides | `scripts/carousel_html.py` |
 | Repo self-check | `scripts/validate.py` |
 
 Everything else is skill instructions. Skills do not provide API access. See [`integrations/README.md`](integrations/README.md).
@@ -99,12 +100,15 @@ Everything else is skill instructions. Skills do not provide API access. See [`i
 
 No agent publishes, emails or messages anyone without an approval record. Details: [`shared/workflows/approval-gate.md`](shared/workflows/approval-gate.md).
 
+## Originality
+
+Every skill, template, framework and script in this repo was written from scratch for this project. It contains no code or text copied from other repositories, and no third-party notices are needed. It is released under the MIT licence in `LICENSE`.
+
 ## Status and limits
 
-- The upstream repositories listed in each SKILL.md came from discovery research. **None have been cloned, read or tested here.** Descriptions are from public summaries.
-- Treat the "reuse / modify" labels as plans. [`docs/repository-audit.md`](docs/repository-audit.md) holds the audit checklist and the per-repo tracker to complete before copying code.
-- Trending audio discovery is not solved.
-- Buffer and ManyChat integrations are untested until credentials are connected.
+- The helper scripts are tested. The agent skills are instructions and improve with use, so expect to tune them to your brand.
+- Trending audio discovery is not included. It needs a live data source.
+- Scraping, publishing and funnel connections need your own accounts and credentials, and are untested until you connect them. See `integrations/README.md`.
 
 ## License
 

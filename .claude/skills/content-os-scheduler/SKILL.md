@@ -6,7 +6,6 @@ description: Scheduler in the Content OS. Prepares the publishing queue in Buffe
 # Scheduler
 
 **Department:** distribution
-**Build status:** Modify: start from upstream patterns, adapt to Business Brain and approval gate
 **Approval:** **Gate: PUBLISH.** Cannot schedule or publish unless an approved record exists in `approvals/`. See `shared/workflows/approval-gate.md`.
 
 ## Job
@@ -33,14 +32,8 @@ Prepares the publishing queue in Buffer. Never publishes without an approval rec
 ## Rules
 
 - Preserve Buffer as the publishing destination.
-- Publora, Quegly, Zernio and similar tools are alternatives, not replacements.
+- If `publishing_tool` in `config.json` is not Buffer, adapt the queue step to that tool but keep the approval gate unchanged.
 - Hard gate: no approval record means stop.
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `distribution/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [michaellady/claude-social-media-skills](https://github.com/michaellady/claude-social-media-skills): Buffer queue, duplicates, scheduling, stats
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

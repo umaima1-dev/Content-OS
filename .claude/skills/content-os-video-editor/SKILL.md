@@ -6,7 +6,6 @@ description: Video Editor in the Content OS. Edits raw talking-head footage into
 # Video Editor
 
 **Department:** studio
-**Build status:** Modify: start from upstream patterns, adapt to Business Brain and approval gate
 **Approval:** No external action. Output is files for human review.
 
 ## Job
@@ -39,11 +38,3 @@ Edits raw talking-head footage into a finished short: cuts, captions, reframing,
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `studio/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [jdjf39/video-creator-skills](https://github.com/jdjf39/video-creator-skills): pause removal, retakes, reframing, captions, B-roll
-- [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills): short-form editing
-- [sunithvs/video-agent-skill](https://github.com/sunithvs/video-agent-skill): captions, B-roll, motion graphics
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

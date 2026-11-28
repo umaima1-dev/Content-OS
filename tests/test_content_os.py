@@ -69,6 +69,22 @@ class Snapshot(unittest.TestCase):
         import site_snapshot
         with self.assertRaises(ValueError): site_snapshot.fetch("file:///etc/passwd")
 
+class Carousel(unittest.TestCase):
+    def test_renders_slides_and_escapes(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import carousel_html
+        deck = {"theme": {"accent": "javascript:evil", "handle": "@a<b>"}, "slides": [
+            {"type": "hook", "heading": "Hi <script>x</script>"}, {"type": "cta", "heading": "Go", "body": "Now"}]}
+        h = carousel_html.render(deck)
+        self.assertEqual(h.count('class="slide'), 2)
+        self.assertNotIn("<script>x", h); self.assertNotIn("javascript:evil", h)
+        self.assertIn("2/2", h)
+    def test_example_deck_renders(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import carousel_html
+        d = json.load(open(os.path.join(ROOT, "studio", "carousels", "_deck-example.json")))
+        self.assertIn("1080px", carousel_html.render(d))
+
 class Repo(unittest.TestCase):
     def test_validate(self):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "validate.py")], capture_output=True, text=True)

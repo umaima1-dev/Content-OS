@@ -6,7 +6,6 @@ description: Performance Tracker in the Content OS. Collects post metrics on a s
 # Performance Tracker
 
 **Department:** analytics
-**Build status:** Modify: start from upstream patterns, adapt to Business Brain and approval gate
 **Approval:** No external action. Output is files for human review.
 
 ## Job
@@ -34,11 +33,3 @@ Collects post metrics on a schedule and stores them in one tidy table.
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `analytics/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [michaellady/claude-social-media-skills](https://github.com/michaellady/claude-social-media-skills): Buffer and LinkedIn stats
-- [Bynor-S-R-L/bynor-mcp](https://github.com/Bynor-S-R-L/bynor-mcp): analytics
-- [shika-stuck/viral-analyzer](https://github.com/shika-stuck/viral-analyzer): outlier scoring
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

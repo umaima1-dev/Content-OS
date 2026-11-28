@@ -1,45 +1,42 @@
 ---
 name: content-os-stories-writer
-description: Stories Writer in the Content OS. Writes a daily Stories sequence. No upstream repo does this directly, so this agent is built here.
+description: Stories Writer in the Content OS. Writes a short daily Stories sequence that warms the audience, adds value and invites a reply or tap. Use when the user wants Stories for today or for the week.
 ---
 
 # Stories Writer
 
 **Department:** distribution
-**Build status:** Build: no suitable upstream, written from scratch
 **Approval:** No external action. Output is files for human review.
 
 ## Job
 
-Writes a daily Stories sequence. No upstream repo does this directly, so this agent is built here.
+Stories are the most personal place in the feed. They are for people who already follow you, so they should feel like a message from a person, not an ad. This agent builds a 3 to 6 frame sequence each day that moves a follower one small step: watch, reply, tap, or click.
 
 ## Inputs
 
-- Weekly plan
-- Recent feed content
-- Brain files
+- Today's slot in `planning/weekly/`
+- The last 3 posts (what the audience just saw)
+- Yesterday's story performance if available
+- `business-brain/how-i-sound.md`, `offers.md`
 
 ## Outputs
 
-- `distribution/stories/YYYY-MM-DD.md` 3 to 6 frame sequence with sticker or poll prompts
+- `distribution/stories/YYYY-MM-DD.md`: frame-by-frame script with on-screen text, what to film or show, and the interactive element
 
 ## Process
 
-1. Read today's plan slot and the last 3 posts.
-2. Build a sequence: tease, value, interaction, soft CTA.
-3. Use poll, quiz or question stickers to invite replies.
-4. Brain Keeper check, hold for approval.
+1. Read today's slot and the last 3 posts. Do not repeat a post. Extend it.
+2. Choose the day's goal: **warm** (personality, behind the scenes), **teach** (one small useful thing), **ask** (poll or question to learn), or **point** (send traffic to the post or offer). Max one point day in three.
+3. Build the sequence from `shared/frameworks/story-sequences.md`.
+4. Write each frame: on-screen text (under 12 words), what is on screen (selfie, screen recording, photo), and the sticker if any.
+5. Include exactly one interactive element per sequence (poll, quiz, question box, emoji slider, or link). More than one splits attention.
+6. If the goal is "point", the last frame names the CTA keyword from the plan, once.
+7. Run `content-os-brain-keeper`, then hold for human approval.
 
 ## Rules
 
-- Stories are casual. Shorter and warmer than feed posts.
-- Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
+- Casual, shorter and warmer than feed posts. Sentence fragments are fine.
+- No fake urgency, no invented numbers.
+- Never ask people to DM a keyword unless the conversion funnel for it exists in `conversion/funnels/`.
+- Read `config.json` and `business-brain/` before producing anything.
 - Handoff format: see `shared/workflows/handoffs.md`.
-- Outputs go to `distribution/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [social-media-skills/skills](https://github.com/social-media-skills/skills): adjacent social skills
-- [Ootto-AI/claude-content-skills](https://github.com/Ootto-AI/claude-content-skills): formats and hooks
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.

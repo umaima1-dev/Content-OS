@@ -6,7 +6,6 @@ description: Conversion Builder in the Content OS. Builds the comment-to-freebie
 # Conversion Builder
 
 **Department:** conversion
-**Build status:** Build: no suitable upstream, written from scratch
 **Approval:** **Gate: OUTBOUND MESSAGE.** Cannot send, post or message anyone unless an approved record exists in `approvals/`. See `shared/workflows/approval-gate.md`.
 
 ## Job
@@ -38,9 +37,3 @@ Builds the comment-to-freebie funnel for each post: freebie, keyword, ManyChat f
 - Read `config.json` and `business-brain/` before producing anything. If a Brain file is empty, ask Brain Keeper to build it first.
 - Handoff format: see `shared/workflows/handoffs.md`.
 - Outputs go to `conversion/` (folders are created by the repo).
-
-## Upstream references (study, do not blindly install)
-
-- [AleemHaider/manychat-mcp](https://github.com/AleemHaider/manychat-mcp): 18 tools: subscribers, tags, fields, flows, content
-
-These links come from discovery research and have not been audited. Record findings in `docs/repository-audit.md` before copying anything.
