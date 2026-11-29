@@ -1,25 +1,21 @@
-Content OS Commercial License (Single Buyer, Internal Use)
+MIT License
 
-Copyright (c) 2026 umaima1-dev. All rights reserved.
+Copyright (c) 2026 umaima1-dev
 
-DRAFT TERMS. Have a lawyer review and replace the licensor name with your legal name or company before relying on this.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-1. Definitions. "Software" means all files in this repository, including skills, templates, frameworks, scripts and documentation. "Licensor" means the copyright holder named above. "Licensee" means the one person or one business that purchased a licence from the Licensor.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. Evaluation. Anyone may view and clone this repository to evaluate it. Evaluation gives no right to use the Software to produce content for any real brand or business, or to share it.
-
-3. Grant. On purchase, the Licensor grants the Licensee a non-exclusive, non-transferable, non-sublicensable licence to install, run and modify the Software for the Licensee's own brand and business.
-
-4. Restrictions. Without the Licensor's written permission the Licensee and anyone else may not: (a) sell, resell, rent, lease or sublicense the Software or any modified version; (b) share, publish or distribute the Software or any substantial part of it, including in public repositories, courses, templates, marketplaces or communities; (c) offer the Software, or a service built mainly from it, to third parties; (d) use it to create content for clients or other businesses; (e) remove or alter this licence.
-
-5. Output. Content the Licensee creates using the Software belongs to the Licensee.
-
-6. Ownership. The Licensor keeps all rights in the Software. No rights are granted except those stated here.
-
-7. No warranty. The Software is provided "as is", without warranty of any kind, express or implied. The Licensee is responsible for reviewing all output and for complying with platform rules and applicable law before publishing or messaging anyone.
-
-8. Limit of liability. To the maximum extent permitted by law, the Licensor is not liable for any indirect, incidental or consequential loss, or for any loss exceeding the price the Licensee paid.
-
-9. Termination. This licence ends automatically if the Licensee breaks any term. The Licensee must then stop using the Software and delete all copies.
-
-10. Third-party services. Services the Software can connect to (for example scraping, scheduling or messaging tools) are governed by their own terms and the Licensee's own accounts.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
