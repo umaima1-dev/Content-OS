@@ -102,7 +102,7 @@ No agent publishes, emails or messages anyone without an approval record. Detail
 
 ## Originality
 
-Every skill, template, framework and script in this repo was written from scratch for this project. It contains no code or text copied from other repositories, and no third-party notices are needed. It is released under the MIT licence in `LICENSE`.
+Every skill, template, framework and script in this repo was written from scratch for this project. It contains no code or text copied from other repositories, and no third-party notices are needed. It is licensed under the Content OS Commercial License in `LICENSE`.
 
 ## Status and limits
 
@@ -112,4 +112,4 @@ Every skill, template, framework and script in this repo was written from scratc
 
 ## License
 
-MIT. See `LICENSE`.
+Content OS Commercial License (single buyer, internal use). You can view and clone this repo to evaluate it. Using it for your brand requires a purchased licence. See `LICENSE`.
